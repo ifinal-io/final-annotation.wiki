@@ -35,3 +35,21 @@ public class MyQuery implements IQuery{
 
 更多请查看[Query](Query)。
 
+## Update
+
+使用编程方式进行数据更新：
+
+```sql
+UPDATE SET name = #{name} AND version = version + 1
+```
+
+* 编码
+
+```java
+new Update()
+    .set("name","myname")
+    .incr("version");
+```
+
+
+
