@@ -1,5 +1,5 @@
 ## Sidebar
 
-* Query[Query]
+* [Query](Query)
   * [Criterion](Criterion)
 
