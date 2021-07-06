@@ -1,4 +1,5 @@
+## Sidebar
 
-## Final annotaion Query
+* Final Annotation Query
+  * [查询](query)
 
-* [查询](query.md)
